@@ -4,4 +4,5 @@
 4. Implement Moderation tool to only return approved stores in the search results and censor banned stores.(Also allow for updates to the search engine database, and ensure the tool is behind a vpn potentially split into read and write versions)
 5. Implement Web interface to allow people to ban or approve stores. 
 6. Implement Moderation tool automation and ML(Bayesian Filter).
+7. Implement Improved Search Engine Caching to remove listings if they have not been crawled in over a week.
 
